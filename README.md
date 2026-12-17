@@ -1,6 +1,10 @@
-# 🎯 InterviewAI - Professional Interview Intelligence Platform
+# AI Interview Prep — AI-Powered Mock Interview Platform
 
-**Created & Authored by: [Karan Shelar](https://github.com/Edge-Explorer)**
+**Repository maintained by: [Goguri Mourya (MouryaX)](https://github.com/MouryaX)**
+
+Personal learning adaptation of InterviewAI, originally created by [Karan Shelar](https://github.com/Edge-Explorer). Original MIT copyright and license notices remain applicable.
+
+The feature descriptions and roadmap below are inherited from the upstream documentation; implementation and completion status have not been independently verified for this copy.
 
 ---
 
@@ -19,7 +23,7 @@
 
 ## 🌟 The Simulation Philosophy
 
-InterviewAI is not just a "mock interview" tool; it is an **Advanced Intelligent Simulation Entity**. While traditional platforms rely on static question banks, InterviewAI uses a **Dynamic Agentic Loop** to synthesize the reality of the 2025/2026 job market.
+AI Interview Prep is an AI-powered mock interview application that uses dynamic question generation and contextual feedback. The inherited architecture uses an agentic workflow to support interview preparation.
 
 ### 🎭 The Persona Architecture
 We don't just ask questions; we simulate **Human Personalities**:
@@ -30,14 +34,14 @@ We don't just ask questions; we simulate **Human Personalities**:
 
 ## 🚀 Technical Innovation: The "Agentic Edge" (v2.3 — Domain-Aware Round Engine)
 
-What makes this project unique in the industry is its **Three-Tier Intelligence Architecture**, designed to solve the "Knowledge Gap" in AI:
+The upstream project describes its **Three-Tier Intelligence Architecture**, designed to solve the "Knowledge Gap" in AI:
 
-1.  **The Curated Core**: Local access to **402 expert-verified company profiles** across 12 domains for zero-latency, reliable data.
+1.  **The Curated Core**: Local access to **402 company profiles (upstream-reported)** across 12 domains for zero-latency, reliable data.
 2.  **The Agentic Discovery Loop (LangGraph)**: An autonomous multi-agent team that researches public companies in real-time.
     *   **Dynamic Domain Intelligence**: Automatically prevents "Role Forcing" (e.g., won't force LeetCode questions on a legal or clinical role).
     *   **Geographic Guardrails**: Prevents acronym collisions (e.g., identifying **MOC Cancer Care India** vs **Moffitt USA**) by localized search auditing.
     *   **Generic Article Purge**: Python-level domain blocklist strips SEO junk (datacamp, guru99, intellipaat, etc.) before the AI ever sees the data.
-3.  **Stealth Mode & Synthetic Fallback**: A world-first feature that **Reverse-Engineers company DNA** from a Job Description. If a company is in "Stealth Mode" (non-public), the AI synthesizes a high-fidelity interview based on industry-standard benchmarking.
+3.  **Stealth Mode & Synthetic Fallback**: A feature that **Reverse-Engineers company DNA** from a Job Description. If a company is in "Stealth Mode" (non-public), the AI synthesizes a high-fidelity interview based on industry-standard benchmarking.
 4.  **Domain-Aware Round Engine (v2.3)**: Each of the 12 career domains gets its own interview structure — Finance gets Case Study rounds, Healthcare gets Situational/Clinical rounds, Creative gets Portfolio Review. No more forcing tech candidates' rounds onto Accounting or Legal applicants.
 5.  **Crowdsourced Self-Learning Memory (v2.4)**: The system now learns from its users. The **Stealth Registry** implements a "Witness vs Expert" consensus logic. It builds high-fidelity profiles for private startups by aggregating data from persistent "Strugglers" (Structural Roadmap) and Top-Performers (Success Criteria).
 
@@ -406,8 +410,8 @@ graph TD
 
 #### 1. Clone the Repository
 ```bash
-git clone https://github.com/yourusername/interview-prep.git
-cd interview-prep
+git clone https://github.com/MouryaX/AI_Interview_Prep.git
+cd AI_Interview_Prep
 ```
 
 #### 2. Backend Setup
@@ -483,7 +487,7 @@ Frontend will run on `http://localhost:5173`
 ## 📁 Project Structure
 
 ```
-interview-prep/
+AI_Interview_Prep/
 ├── backend/
 │   ├── alembic/              # Database migrations
 │   ├── services/
@@ -747,7 +751,7 @@ Contributions are welcome! Please follow these steps:
 
 ## 📝 License
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+This project is licensed under the MIT License — see the [LICENSE](LICENSE) file for the original copyright and license terms.
 
 ---
 
@@ -762,13 +766,13 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 📧 Contact
 
-For questions or support, please open an issue on GitHub.
+For questions about this repository, open an [issue](https://github.com/MouryaX/AI_Interview_Prep/issues) or visit [MouryaX](https://github.com/MouryaX).
 
 ---
 
 <div align="center">
 
-**Built with ❤️ for those who want to be more than just 'prepared'**
+**AI Interview Prep | MouryaX**
 
 ### 🚀 Journey Status: Phase 1 Complete - Massive Challenges Ahead!
 
