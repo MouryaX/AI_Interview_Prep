@@ -2,17 +2,15 @@
 
 **Repository maintained by: [Goguri Mourya (MouryaX)](https://github.com/MouryaX)**
 
-Personal learning adaptation of InterviewAI, originally created by [Karan Shelar](https://github.com/Edge-Explorer). Original MIT copyright and license notices remain applicable.
+AI Interview Prep is a full-stack mock interview platform for role-specific practice, resume-based question generation, voice interaction and automated performance feedback. It combines a React interface, FastAPI services, PostgreSQL persistence and Gemini-powered interview workflows.
 
-The feature descriptions and roadmap below are inherited from the upstream documentation; implementation and completion status have not been independently verified for this copy.
+The following sections describe the documented architecture and roadmap. Feature availability in this repository has not been independently verified.
 
 ---
 
 > 📚 **Project Docs:** &nbsp;[Challenges](./docs/CHALLENGES.md) &nbsp;|&nbsp; [Next Steps](./docs/NEXT_STEPS.md) &nbsp;|&nbsp; [Coding Round Design](./docs/CODING_ROUND_DESIGN.md) &nbsp;|&nbsp; [Technical Flow](./docs/TECHNICAL_FLOW.md) &nbsp;|&nbsp; [All Docs →](./docs/)
 
 ---
-<div align="center">
-
 ![Version](https://img.shields.io/badge/version-2.4.0-blue.svg)
 ![Status](https://img.shields.io/badge/status-Executive%20Memory-purple.svg)
 ![License](https://img.shields.io/badge/license-MIT-green.svg)
@@ -34,7 +32,7 @@ We don't just ask questions; we simulate **Human Personalities**:
 
 ## 🚀 Technical Innovation: The "Agentic Edge" (v2.3 — Domain-Aware Round Engine)
 
-The upstream project describes its **Three-Tier Intelligence Architecture**, designed to solve the "Knowledge Gap" in AI:
+The documented architecture includes its **Three-Tier Intelligence Architecture**, designed to solve the "Knowledge Gap" in AI:
 
 1.  **The Curated Core**: Local access to **402 company profiles (upstream-reported)** across 12 domains for zero-latency, reliable data.
 2.  **The Agentic Discovery Loop (LangGraph)**: An autonomous multi-agent team that researches public companies in real-time.
@@ -756,6 +754,8 @@ This project is licensed under the MIT License — see the [LICENSE](LICENSE) fi
 ---
 
 ## 🙏 Acknowledgments
+
+- Original InterviewAI project by [Karan Shelar](https://github.com/Edge-Explorer); original MIT copyright and license notices remain applicable.
 
 - **Google Gemini Team** for the powerful AI model
 - **FastAPI** for the excellent web framework
